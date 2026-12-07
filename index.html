@@ -1,24 +1,897 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Computer Science ePortfolio</title>
-</head>
-<body>
-    <h1>Welcome to My Computer Science ePortfolio</h1>
+    <title>Caleb Fitzanko | Computer Science ePortfolio</title>
 
-    <h2>About Me</h2>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #f1f5f9;
+            color: #243247;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 17px;
+            line-height: 1.75;
+        }
+
+        header {
+            background: #13253d;
+            color: white;
+            padding: 65px 24px 40px;
+        }
+
+        header div, main, nav div {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        header h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            line-height: 1.1;
+            margin: 12px 0;
+        }
+
+        header p {
+            color: #d5e2ef;
+            margin: 0;
+        }
+
+        nav {
+            background: #ffffff;
+            border-bottom: 1px solid #d8e1eb;
+        }
+
+        nav div {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px 24px;
+            padding: 16px 24px;
+        }
+
+        nav a {
+            color: #185c91;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 30px 16px;
+        }
+
+        section {
+            background: white;
+            border: 1px solid #d8e1eb;
+            border-radius: 12px;
+            padding: clamp(20px, 4vw, 38px);
+            margin-bottom: 24px;
+            scroll-margin-top: 16px;
+        }
+
+        h2 {
+            color: #13253d;
+            font-size: 1.8rem;
+            line-height: 1.25;
+            margin: 8px 0 24px;
+        }
+
+        h3 {
+            font-size: 1.15rem;
+            color: #185c91;
+            margin-top: 28px;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            color: #46718e;
+        }
+
+        header .eyebrow {
+            color: #a7c9e5;
+        }
+
+        .pending {
+            border-left: 3px solid #a56c24;
+            padding-left: 12px;
+            color: #75501c;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .skills span {
+            background: #e8eff7;
+            color: #13253d;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .results {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 16px;
+            margin: 24px 0;
+        }
+
+        .result {
+            background: #f1f5f9;
+            border: 1px solid #d8e1eb;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .result strong {
+            display: block;
+            color: #185c91;
+            font-size: 28px;
+        }
+
+        .result span {
+            font-size: 14px;
+        }
+
+        a {
+            color: #185c91;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #185c91;
+            outline-offset: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #53657a;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <div class="eyebrow">
+            Southern New Hampshire University | CS 499
+        </div>
+
+        <h1>Caleb Fitzanko</h1>
+
+        <p>
+            Computer Science ePortfolio | Software Engineering
+        </p>
+    </div>
+</header>
+
+<nav aria-label="Portfolio navigation">
+    <div>
+        <a href="#assessment">Self-Assessment</a>
+        <a href="#review">Code Review</a>
+        <a href="#baseline">Original Artifact</a>
+        <a href="#enhancement-1">Software Engineering</a>
+        <a href="#enhancement-2">Algorithms</a>
+        <a href="#enhancement-3">Databases</a>
+    </div>
+</nav>
+
+<main>
+
+    <!-- PROFESSIONAL SELF-ASSESSMENT -->
+
+    <section id="assessment">
+
+        <div class="eyebrow">Professional Introduction</div>
+
+        <h2>Professional Self-Assessment</h2>
+
+        <p>
+            Completing the Computer Science program at Southern New
+            Hampshire University has helped me develop a practical
+            approach to software engineering. I have learned to look
+            beyond whether a program runs and consider whether it is
+            maintainable, understandable, secure, and useful. My
+            professional goal is to work in software engineering,
+            particularly full-stack and back-end development. I value
+            clear documentation, reliable testing, and solutions that
+            meet user needs.
+        </p>
+
+        <h3>Collaboration and Communication</h3>
+
+        <p>
+            Collaboration and communication are important parts of
+            software development. Throughout my coursework, discussion
+            activities and project documentation have helped me practice
+            explaining technical decisions to different audiences.
+            In CS 465, preparing a software design document helped me
+            consider how application requirements and architecture can
+            be communicated to stakeholders.
+        </p>
+
+        <p>
+            In professional settings, I intend to use code reviews,
+            clear requirements, and constructive feedback to help teams
+            make informed decisions. I understand that successful
+            software development requires more than technical knowledge.
+            Developers must also be able to communicate their decisions,
+            understand the needs of others, and work toward shared goals.
+        </p>
+
+        <h3>Data Structures and Algorithms</h3>
+
+        <p>
+            My coursework in data structures and algorithms taught me
+            to consider how the organization of data affects the
+            efficiency of a solution. In addition to my capstone,
+            my artificial intelligence coursework introduced me to
+            image classification and reinforcement learning. These
+            experiences helped me understand the importance of
+            evaluating results rather than assuming an implementation
+            is effective.
+        </p>
+
+        <p>
+            My software testing coursework also gave me experience
+            with Java and JUnit, reinforcing the value of repeatable
+            tests and checking expected behavior. These skills have
+            helped me approach programming problems more systematically
+            and consider the trade-offs associated with different
+            solutions.
+        </p>
+
+        <h3>Software Engineering and Databases</h3>
+
+        <p>
+            Full-stack development has helped me understand the
+            relationship between interfaces, application logic, and
+            persistent data. Working with JavaScript, TypeScript,
+            Angular, Node.js, Express, and MongoDB has given me
+            experience across these layers.
+        </p>
+
+        <p>
+            I have learned that maintainable software requires clear
+            organization, reusable components, appropriate error
+            handling, and effective testing. Database development
+            has also taught me the importance of data integrity,
+            efficient queries, and maintaining compatibility between
+            the database and the application.
+        </p>
+
+        <h3>Security</h3>
+
+        <p>
+            I have developed a security mindset by considering
+            malformed input, data integrity, and the risks of exposing
+            configuration details. I recognize that validation is only
+            one part of security and that authentication, authorization,
+            and deployment configuration also require careful review.
+        </p>
+
+        <p>
+            My capstone enhancements demonstrate how security can be
+            incorporated into everyday development through input
+            validation, database constraints, safer configuration
+            practices, and limitations on database queries.
+        </p>
+
+        <h3>Portfolio Overview</h3>
+
+        <p>
+            The artifacts in this portfolio demonstrate these skills
+            through three enhancements to Travlr Getaways, a travel
+            management application developed in CS 465. The software
+            engineering enhancement focuses on reusable validation and
+            error handling. The algorithms enhancement introduces
+            searching, filtering, sorting, and indexed lookup. The
+            database enhancement focuses on schema constraints,
+            indexes, pagination, and safer data operations.
+        </p>
+
+        <p>
+            Together, these improvements illustrate how changes in one
+            layer of a system can affect other layers. My milestone
+            records document 21 passing automated tests for the
+            algorithms enhancement and 13 passing tests for database
+            input and query validation. The algorithms milestone also
+            records a successful Angular production build and browser
+            testing with four trips.
+        </p>
+
+        <p>
+            These results provide concrete evidence of my progress,
+            while live database integration testing remains an area
+            for further verification. This portfolio represents my
+            growth toward becoming a developer who can evaluate
+            trade-offs, communicate technical decisions, and build
+            dependable software.
+        </p>
+
+        <div class="results">
+            <div class="result">
+                <strong>21/21</strong>
+                <span>Algorithm Tests Passed</span>
+            </div>
+
+            <div class="result">
+                <strong>13/13</strong>
+                <span>Database Tests Passed</span>
+            </div>
+
+            <div class="result">
+                <strong>3</strong>
+                <span>Enhancement Categories</span>
+            </div>
+
+            <div class="result">
+                <strong>4</strong>
+                <span>Trips Used in Browser Testing</span>
+            </div>
+        </div>
+
+        <h3>Technical Skills</h3>
+
+        <div class="skills">
+            <span>Java</span>
+            <span>Python</span>
+            <span>JavaScript</span>
+            <span>TypeScript</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Angular</span>
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>MongoDB</span>
+            <span>Mongoose</span>
+            <span>SQL</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>JUnit</span>
+            <span>Software Testing</span>
+            <span>REST APIs</span>
+            <span>Data Structures</span>
+            <span>Algorithms</span>
+        </div>
+
+    </section>
+
+
+    <!-- CODE REVIEW -->
+
+    <section id="review">
+
+        <div class="eyebrow">Milestone One</div>
+
+        <h2>Code Review</h2>
+
+        <p>
+            The code review introduces the Travlr Getaways application,
+            explains its existing functionality, identifies areas for
+            improvement, and discusses planned enhancements in software
+            engineering, algorithms and data structures, and databases.
+        </p>
+
+        <p>
+            The purpose of the review is to communicate technical
+            decisions, identify potential weaknesses, and explain how
+            the proposed enhancements align with the Computer Science
+            program outcomes.
+        </p>
+
+        <p class="pending">
+            Code review video link: To be added.
+        </p>
+
+    </section>
+
+
+    <!-- ORIGINAL ARTIFACT -->
+
+    <section id="baseline">
+
+        <div class="eyebrow">Project Foundation</div>
+
+        <h2>Travlr Getaways</h2>
+
+        <p>
+            Travlr Getaways is a full-stack travel management application
+            originally developed during CS 465 at Southern New Hampshire
+            University. The application includes a public-facing travel
+            website, an Angular administrative interface, an Express
+            and Node.js backend, and a MongoDB database.
+        </p>
+
+        <p>
+            The application allows travel information to be displayed
+            and managed through an interface that communicates with
+            a REST API and persistent database.
+        </p>
+
+        <h3>Original Artifact Availability</h3>
+
+        <p>
+            The original completed CS 465 submission is no longer
+            available. The earliest available full-stack milestone
+            version is being used as a baseline for comparison.
+            This version is not an untouched copy of the original
+            submission and already includes algorithm enhancements.
+            The enhanced milestone versions are presented separately
+            to demonstrate the documented improvements.
+        </p>
+
+        <p class="pending">
+            Baseline source code: To be uploaded.
+        </p>
+
+    </section>
+
+
+    <!-- ENHANCEMENT ONE -->
+
+    <section id="enhancement-1">
+
+        <div class="eyebrow">Enhancement One | Milestone Two</div>
+
+        <h2>Software Design and Engineering</h2>
+
+        <h3>Artifact Description and Selection</h3>
+
+        <p>
+            For this milestone, I selected Travlr, a travel booking
+            and trip management application that I originally developed
+            during CS 465. The project includes a Node.js and Express
+            backend, a MongoDB database, and an Angular administration
+            interface. I chose it for my ePortfolio because it shows
+            how I can work with different parts of an application
+            rather than focusing on only one programming language
+            or feature.
+        </p>
+
+        <p>
+            The trip management functionality is particularly useful
+            for demonstrating how a user interface communicates with
+            an API and how the API processes information before
+            storing it.
+        </p>
+
+        <h3>Enhancements and Course Outcomes</h3>
+
+        <p>
+            My software design and engineering improvements focused
+            on making the existing application easier to maintain
+            and more dependable. I moved trip input checks into a
+            reusable validation function, improved the messages and
+            HTTP status codes returned when a request fails, and
+            added validation when existing trips are updated.
+        </p>
+
+        <p>
+            In the Angular add and edit forms, I added clearer feedback
+            when saving fails and prevented repeated submissions while
+            a save is in progress. I also added automated tests for
+            the shared validation function.
+        </p>
+
+        <p>
+            These changes demonstrate progress toward the program
+            outcome of using appropriate computing tools and techniques
+            to deliver practical solutions. They also support the
+            security outcome by rejecting malformed input instead of
+            assuming every request is valid.
+        </p>
+
+        <h3>Reflection</h3>
+
+        <p>
+            The most important lesson I learned was that improving
+            software is not always about adding new features. Some
+            of the most useful improvements happen behind the scenes.
+            Previously, the trip API accepted values directly from
+            requests, which could make problems harder to diagnose.
+            By validating data before it reaches the database, I made
+            the expected behavior easier to understand and test.
+        </p>
+
+        <p>
+            Another challenge was keeping the Angular forms and backend
+            consistent, since a change in one layer can affect another.
+            Working through that relationship helped me better
+            understand why clear error messages, reusable code, and
+            testing are important when developing an application that
+            other people may eventually maintain.
+        </p>
+
+        <h3>Testing Results</h3>
+
+        <p>
+            The included Node.js validation tests passed. The complete
+            application has not been verified with a live MongoDB
+            connection in this milestone package. Broader integration
+            testing remains a verification step.
+        </p>
+
+        <p class="pending">
+            Enhancement One source code: To be uploaded.
+        </p>
+
+    </section>
+
+
+    <!-- ENHANCEMENT TWO -->
+
+    <section id="enhancement-2">
+
+        <div class="eyebrow">Enhancement Two | Milestone Three</div>
+
+        <h2>Algorithms and Data Structures</h2>
+
+        <h3>Artifact Description and Selection</h3>
+
+        <p>
+            For this milestone, I chose Travlr Getaways, a travel
+            website project I developed in my CS 465 course in 2026.
+            The project has a public-facing website, a database that
+            stores trip information, and an administrative area where
+            trips can be managed. The administrative area uses Angular,
+            which is a tool for building interactive web pages.
+            The server uses Express, and the trip information is
+            stored in MongoDB.
+        </p>
+
+        <p>
+            I selected this project because it gave me an opportunity
+            to improve a feature that people would actually use.
+            Originally, the administrative trip page displayed the
+            trips but did not provide a way to search, filter, or
+            sort them.
+        </p>
+
+        <h3>Enhancement and Demonstrated Skills</h3>
+
+        <p>
+            I added three features to the trip page. Users can now
+            search for trips using words from a trip's name, code,
+            resort, or description. They can enter a maximum price
+            to hide trips that cost more than their budget. They
+            can also sort trips alphabetically or by price.
+        </p>
+
+        <p>
+            These features use algorithms, which are step-by-step
+            instructions that tell a computer how to complete a task.
+            I placed the main instructions in a separate TypeScript
+            file so they would be easier to understand and test.
+        </p>
+
+        <p>
+            I also used a Map, a data structure that pairs a unique
+            key with a value, to find trips by their codes without
+            having to search through the entire list each time.
+            Creating the Map requires going through the trips once,
+            but finding a code afterward is usually very fast.
+        </p>
+
+        <p>
+            Searching and filtering examine each trip, while sorting
+            takes more work as the number of matching trips increases.
+            I made sure sorting does not change the original list
+            of trips.
+        </p>
+
+        <h3>Course Outcomes</h3>
+
+        <p>
+            This enhancement supports the course outcome of designing
+            and evaluating solutions using algorithms and data
+            structures. Rather than simply displaying information,
+            the application now helps users find and organize it.
+        </p>
+
+        <p>
+            It also shows software engineering skills because the
+            search and sorting instructions are kept separate from
+            the page layout. That makes the project easier to
+            maintain and allows each feature to be tested on its own.
+            I wrote automated tests to check trip-code searches,
+            filters, sorting, unchanged original data, and searches
+            with no results.
+        </p>
+
+        <h3>Reflection and Challenges</h3>
+
+        <p>
+            One lesson I learned is that even a simple-looking feature
+            can require careful planning. For example, trip prices
+            were stored as text with dollar signs and commas. Before
+            the application can compare prices correctly, it must
+            treat them as numbers.
+        </p>
+
+        <p>
+            I also had to decide what should happen when two trips
+            cost the same amount. Sorting those trips by name gives
+            users a predictable result.
+        </p>
+
+        <p>
+            During testing, I discovered that two test cases expected
+            the wrong alphabetical order, and another test used a
+            price format that Angular could not display. After
+            correcting these issues, all 21 automated tests passed.
+            The Angular production build also succeeded, and I tested
+            the new features in the browser using four trips from
+            the database.
+        </p>
+
+        <p>
+            Searching, filtering, sorting, and clearing the filters
+            all worked as expected. This process taught me why
+            testing matters: it helps show not only that code runs,
+            but that it behaves the way users expect.
+        </p>
+
+        <h3>Testing Results</h3>
+
+        <div class="results">
+            <div class="result">
+                <strong>21/21</strong>
+                <span>Automated Tests Passed</span>
+            </div>
+
+            <div class="result">
+                <strong>Passed</strong>
+                <span>Angular Production Build</span>
+            </div>
+
+            <div class="result">
+                <strong>4</strong>
+                <span>Trips Tested in Browser</span>
+            </div>
+        </div>
+
+        <h3>Enhancement Files</h3>
+
+        <ul>
+            <li>trip-algorithms.ts</li>
+            <li>trip-algorithms.spec.ts</li>
+            <li>trip-listing.ts</li>
+            <li>trip-listing.html</li>
+        </ul>
+
+        <p class="pending">
+            Enhancement Two source code: To be uploaded.
+        </p>
+
+    </section>
+
+
+    <!-- ENHANCEMENT THREE -->
+
+    <section id="enhancement-3">
+
+        <div class="eyebrow">Enhancement Three | Milestone Four</div>
+
+        <h2>Databases</h2>
+
+        <h3>Artifact Description and Selection</h3>
+
+        <p>
+            For this milestone, I continued improving Travlr, a
+            full-stack travel application that I originally developed
+            in CS 465. The project uses an Express and Node.js backend,
+            MongoDB with Mongoose to store trip records, and an
+            Angular administrative interface.
+        </p>
+
+        <p>
+            I chose Travlr for my ePortfolio because it represents
+            how different parts of an application work together,
+            and it gives me an opportunity to demonstrate skills
+            that are relevant to a software engineering career.
+            The database is particularly important because the
+            application depends on reliable trip information to
+            display and manage travel packages.
+        </p>
+
+        <h3>Improvements and Skills Demonstrated</h3>
+
+        <p>
+            My database enhancement focused on data integrity, safer
+            database operations, and more predictable queries. I
+            updated the Mongoose trip schema to require meaningful
+            values, limit field lengths, validate the price format,
+            and enforce a unique trip code.
+        </p>
+
+        <p>
+            I added an index for resort and start-date queries, along
+            with pagination and a stable sort so the API does not
+            return an unlimited number of records at once. I also
+            changed the database connection to use an environment
+            variable, improved error reporting, and made the seed
+            script preserve existing records by default.
+        </p>
+
+        <p>
+            The original API response format for individual trip
+            lookups was retained to reduce disruption to the existing
+            frontend. These changes demonstrate that database work
+            is not only about saving information; it also involves
+            protecting data quality, anticipating failures, and
+            considering the effects of design decisions on other
+            parts of the system.
+        </p>
+
+        <h3>Course Outcomes</h3>
+
+        <p>
+            This enhancement makes substantial progress toward the
+            outcome of using appropriate computing tools and
+            techniques to deliver working solutions. MongoDB,
+            Mongoose, indexes, and validation are practical tools
+            for managing application data.
+        </p>
+
+        <p>
+            It also supports the security outcome by reducing the
+            risk of malformed input, limiting oversized queries,
+            and avoiding hard-coded database connection details.
+            Documenting the changes and their trade-offs supports
+            the professional communication outcome.
+        </p>
+
+        <p>
+            My earlier software design and algorithms enhancements
+            address other parts of the program outcomes. These
+            outcomes are partially demonstrated here rather than
+            fully completed by this milestone alone.
+        </p>
+
+        <h3>Reflection and Challenges</h3>
+
+        <p>
+            The biggest lesson from this enhancement was that even
+            small database changes can affect an entire application.
+            For example, a unique index prevents duplicate trip
+            codes, but it can also reveal problems in existing data.
+        </p>
+
+        <p>
+            Pagination makes large queries safer, but it changes how
+            a client retrieves a complete list. I therefore tried
+            to keep the original trip fields and individual lookup
+            response compatible with the existing frontend.
+        </p>
+
+        <p>
+            I also learned the importance of making seed scripts
+            safe to rerun instead of deleting records automatically.
+            I ran automated tests for input and query-option validation,
+            and all 13 passed.
+        </p>
+
+        <p>
+            I have not yet verified the entire application against
+            a live MongoDB instance, so integration testing and
+            checking for pre-existing duplicate codes remain
+            verification steps. This experience helped me think more
+            carefully about maintainability, compatibility, and the
+            responsibility involved in storing application data.
+        </p>
+
+        <h3>Testing Results</h3>
+
+        <div class="results">
+            <div class="result">
+                <strong>13/13</strong>
+                <span>Automated Tests Passed</span>
+            </div>
+
+            <div class="result">
+                <strong>Pending</strong>
+                <span>Live Database Integration Testing</span>
+            </div>
+        </div>
+
+        <p class="pending">
+            Enhancement Three source code: To be uploaded.
+        </p>
+
+    </section>
+
+
+    <!-- PROGRAM OUTCOMES -->
+
+    <section id="outcomes">
+
+        <div class="eyebrow">Computer Science Program</div>
+
+        <h2>Program Outcomes</h2>
+
+        <h3>Outcome One: Collaboration</h3>
+
+        <p>
+            Project documentation, code review practices, and clear
+            organization support collaboration by helping other
+            developers understand technical decisions and maintain
+            existing software.
+        </p>
+
+        <h3>Outcome Two: Professional Communication</h3>
+
+        <p>
+            The professional self-assessment, enhancement narratives,
+            and portfolio presentation demonstrate the ability to
+            communicate technical concepts to different audiences.
+        </p>
+
+        <h3>Outcome Three: Computing Solutions</h3>
+
+        <p>
+            The searching, filtering, sorting, and Map-based indexing
+            enhancements demonstrate the application of algorithms
+            and data structures to practical computing problems.
+        </p>
+
+        <h3>Outcome Four: Computing Tools and Techniques</h3>
+
+        <p>
+            Angular, Node.js, Express, MongoDB, Mongoose, and automated
+            testing demonstrate the use of established computing
+            technologies to develop and improve a full-stack
+            application.
+        </p>
+
+        <h3>Outcome Five: Security Mindset</h3>
+
+        <p>
+            Input validation, database constraints, environment-based
+            configuration, safer database seeding, and query limits
+            demonstrate consideration of potential vulnerabilities,
+            data integrity, and resource protection.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
     <p>
-        I am a Computer Science student at Southern New Hampshire
-        University. This portfolio showcases my skills in software
-        engineering, algorithms, data structures, and databases.
+        Caleb Fitzanko | Computer Science Capstone | 2026
     </p>
 
-    <h2>My Projects</h2>
-    <p>CS 499 Computer Science Capstone</p>
+    <p>
+        Southern New Hampshire University
+    </p>
 
-    <h2>Technical Skills</h2>
-    <p>Java, Python, JavaScript, HTML, CSS, and MongoDB</p>
+    <p>
+        <a href="#assessment">Back to Top</a>
+    </p>
+</footer>
+
 </body>
 </html>
